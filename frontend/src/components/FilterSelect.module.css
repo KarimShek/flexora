@@ -1,0 +1,15 @@
+.select {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #e4e4e7;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  background: #fff;
+  color: #18181b;
+  outline: none;
+  cursor: pointer;
+  min-width: 140px;
+}
+.select:focus {
+  border-color: #84cc16;
+  box-shadow: 0 0 0 2px rgba(132,204,22,0.15);
+}

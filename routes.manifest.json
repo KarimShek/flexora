@@ -1,0 +1,51 @@
+[
+  {
+    "auth_required": false,
+    "method": "GET",
+    "path": "/api/exercises",
+    "response_shape": "array",
+    "sample_body": null,
+    "sample_params": {},
+    "success_status": 200
+  },
+  {
+    "auth_required": false,
+    "method": "GET",
+    "path": "/api/exercises/:id",
+    "response_shape": {
+      "created_at": "datetime",
+      "description": "string",
+      "difficulty": "string",
+      "id": "int",
+      "instructions": "string",
+      "muscle_group": "string",
+      "name": "string"
+    },
+    "sample_body": null,
+    "sample_params": {
+      "id": 1
+    },
+    "success_status": 200
+  },
+  {
+    "auth_required": false,
+    "method": "GET",
+    "path": "/api/muscle-groups",
+    "response_shape": "array",
+    "sample_body": null,
+    "sample_params": {},
+    "success_status": 200
+  },
+  {
+    "auth_required": false,
+    "method": "GET",
+    "path": "/api/health",
+    "request_body": null,
+    "response_shape": {
+      "status": "string"
+    },
+    "sample_body": null,
+    "sample_params": null,
+    "success_status": 200
+  }
+]
